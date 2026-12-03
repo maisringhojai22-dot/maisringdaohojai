@@ -1,0 +1,270 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Maisringdao Hojai | Personal Website</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f5f7fa;
+    color: #263445;
+    line-height: 1.7;
+}
+
+/* Navigation */
+header {
+    background: #102a43;
+    color: white;
+    padding: 20px 8%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+.logo {
+    font-size: 21px;
+    font-weight: bold;
+    letter-spacing: 1px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin-left: 22px;
+    font-size: 14px;
+}
+
+nav a:hover {
+    color: #38bdf8;
+}
+
+/* Home */
+.hero {
+    min-height: 490px;
+    display: flex;
+    align-items: center;
+    padding: 70px 10%;
+    background: linear-gradient(120deg, #102a43, #176b87);
+    color: white;
+}
+
+.hero-content {
+    max-width: 800px;
+}
+
+.hero h1 {
+    font-size: 48px;
+    margin-bottom: 12px;
+}
+
+.hero h2 {
+    color: #7dd3fc;
+    font-size: 23px;
+    margin-bottom: 20px;
+}
+
+.hero p {
+    font-size: 17px;
+    margin-bottom: 30px;
+}
+
+.btn {
+    display: inline-block;
+    padding: 12px 26px;
+    background: #38bdf8;
+    color: #102a43;
+    text-decoration: none;
+    border-radius: 5px;
+    font-weight: bold;
+}
+
+.btn:hover {
+    background: white;
+}
+
+/* About */
+section {
+    padding: 75px 10%;
+}
+
+.about {
+    background: white;
+    text-align: center;
+}
+
+.section-title {
+    font-size: 32px;
+    color: #102a43;
+    margin-bottom: 25px;
+}
+
+.about p {
+    max-width: 850px;
+    margin: auto;
+    font-size: 17px;
+}
+
+/* Contact */
+.contact {
+    background: #eaf4f8;
+    text-align: center;
+}
+
+.contact p {
+    margin: 12px 0;
+    font-size: 16px;
+}
+
+/* Footer */
+footer {
+    background: #102a43;
+    color: white;
+    text-align: center;
+    padding: 25px;
+    font-size: 14px;
+}
+
+/* Mobile Responsive */
+@media(max-width: 650px) {
+    header {
+        justify-content: center;
+        gap: 15px;
+    }
+
+    nav a {
+        margin: 7px;
+        display: inline-block;
+    }
+
+    .hero h1 {
+        font-size: 34px;
+    }
+
+    .hero h2 {
+        font-size: 19px;
+    }
+
+    section {
+        padding: 50px 7%;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<!-- HEADER -->
+<header>
+    <div class="logo">MAISRINGDAO HOJAI</div>
+
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#about">About Me</a>
+        <a href="#contact">Contact</a>
+    </nav>
+</header>
+
+<!-- HOME SECTION -->
+<div class="hero" id="home">
+
+    <div class="hero-content">
+
+        <h1>Maisringdao Hojai</h1>
+
+        <h2>Junior Engineer</h2>
+
+        <p>
+            Serving at Maibang Municipal Board,
+            Maibang, Dima Hasao, Assam.
+
+            Dedicated to engineering excellence,
+            municipal development and public service.
+        </p>
+
+        <a href="#about" class="btn">
+            About Me
+        </a>
+
+    </div>
+
+</div>
+
+<!-- ABOUT ME SECTION -->
+<section class="about" id="about">
+
+    <h2 class="section-title">About Me</h2>
+
+    <p>
+        I am a Junior Engineer serving at Maibang
+        Municipal Board, Maibang, Dima Hasao, Assam.
+
+        My professional work focuses on municipal
+        infrastructure development, civil engineering,
+        project planning, construction supervision,
+        and public service delivery.
+
+        I am committed to contributing to sustainable
+        development and improving public infrastructure
+        through responsible engineering practices.
+    </p>
+
+</section>
+
+<!-- CONTACT SECTION -->
+<section class="contact" id="contact">
+
+    <h2 class="section-title">Contact Me</h2>
+
+    <p><strong>Name:</strong> Maisringdao Hojai</p>
+
+    <p><strong>Designation:</strong> Junior Engineer</p>
+
+    <p><strong>Organization:</strong> Maibang Municipal Board</p>
+
+    <p><strong>Location:</strong> Maibang, Dima Hasao, Assam</p>
+
+    <p>
+        <strong>Email:</strong>
+        maisringhojai22@gmail.com
+    </p>
+
+    <br>
+
+    <a href="mailto:maisringhojai22@gmail.com"
+       class="btn">
+       Send Email
+    </a>
+
+</section>
+
+<!-- FOOTER -->
+<footer>
+
+    <p>
+        © <span id="year"></span> Maisringdao Hojai.
+        All Rights Reserved.
+    </p>
+
+    <p>Personal Portfolio Website</p>
+
+</footer>
+
+<script>
+document.getElementById("year").textContent =
+new Date().getFullYear();
+</script>
+
+</body>
+</html>
