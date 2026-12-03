@@ -60,8 +60,30 @@ nav a:hover {
     color: white;
 }
 
+.hero-inner {
+    width: 100%;
+    max-width: 1100px;
+    margin: 0 auto;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 45px;
+}
+
 .hero-content {
+    flex: 1;
     max-width: 800px;
+}
+
+.profile-photo {
+    width: 230px;
+    height: 230px;
+    object-fit: cover;
+    object-position: center;
+    border-radius: 50%;
+    border: 5px solid white;
+    box-shadow: 0 8px 25px rgba(0,0,0,0.25);
+    flex-shrink: 0;
 }
 
 .hero h1 {
@@ -148,6 +170,17 @@ footer {
         display: inline-block;
     }
 
+    .hero-inner {
+        flex-direction: column-reverse;
+        text-align: center;
+        gap: 25px;
+    }
+
+    .profile-photo {
+        width: 170px;
+        height: 170px;
+    }
+
     .hero h1 {
         font-size: 34px;
     }
@@ -179,6 +212,8 @@ footer {
 <!-- HOME SECTION -->
 <div class="hero" id="home">
 
+    <div class="hero-inner">
+
     <div class="hero-content">
 
         <h1>Maisringdao Hojai</h1>
@@ -196,6 +231,12 @@ footer {
         <a href="#about" class="btn">
             About Me
         </a>
+
+    </div>
+
+    <!-- Upload your photo to the repository as profile.jpg -->
+    <img src="profile.jpg" alt="Profile photo of Maisringdao Hojai"
+         class="profile-photo">
 
     </div>
 
